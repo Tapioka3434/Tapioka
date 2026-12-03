@@ -7,8 +7,11 @@ Segue o que ta sendo pedido, abre o calibrar primeiro e faça oq foi pedido ai, 
 KEYBINDS GUITAR DUEL LANE (IN ORDER/EM ORDEM) : E, D, J, K
 COLORS FOR THE LANES : 
 E : 255, 0, 255
+
 D : 0, 255, 0
+
 J : 255, 0, 128
+
 K : 128, 0, 255
 
 FOR ANY OTHER COUNTRY
