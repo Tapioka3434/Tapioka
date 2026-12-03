@@ -5,14 +5,7 @@ PARA BRASILEIROS
 Segue o que ta sendo pedido, abre o calibrar primeiro e faça oq foi pedido ai, e depois abra o iniciar.bat, que tambem vai abrir um terminal te explicando oq fazer, basicamente ja vai ta funcionando.
 
 KEYBINDS GUITAR DUEL LANE (IN ORDER/EM ORDEM) : E, D, J, K
-COLORS FOR THE LANES : 
-E : 255, 0, 255
-
-D : 0, 255, 0
-
-J : 255, 0, 128
-
-K : 128, 0, 255
+COLORS FOR THE LANES : USE DEFAULT!!!
 
 FOR ANY OTHER COUNTRY
 
